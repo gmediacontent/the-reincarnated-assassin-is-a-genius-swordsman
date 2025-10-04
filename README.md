@@ -1,1 +1,2 @@
-# the-reincarnated-assassin-is-a-genius-swordsman
+# The Reincarnated Assassin is a Genius Swordsman
+Une ombre. Raonn était un assassin à la botte du cruel Lord Deluce, jusqu'au jour où il parvint à se soustraire à son emprise... pour être brutalement massacré en retour. Réincarné en joli bébé blond, Raonn n'a qu'un objectif : se venger de Deluce grâce au cercle de feu, une puissante technique de maître épéiste. Le problème, c'est qu'un roi démon menace de lui prendre son corps en accomplissant sa vengeance pour lui ! Raonn sera-t-il consumé par la colère, ou se battra-t-il pour sa nouvelle vie...?
